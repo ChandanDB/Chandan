@@ -1,38 +1,38 @@
 {
-  "updated_at_iso": "2026-12-27 16:30:38",
+  "updated_at_iso": "2026-12-27 16:33:38",
   "binance_futures": [
     {
       "coin": "BTC",
       "pair": "BTCUSDT",
-      "fetched_at_iso": "2026-12-27 16:30:38",
+      "fetched_at_iso": "2026-12-27 16:33:38",
       "status": "error",
       "error": "HTTP Error 400: Bad Request"
     },
     {
       "coin": "ETH",
       "pair": "ETHUSDT",
-      "fetched_at_iso": "2026-12-27 16:30:39",
+      "fetched_at_iso": "2026-12-27 16:33:39",
       "status": "error",
       "error": "HTTP Error 400: Bad Request"
     },
     {
       "coin": "BNB",
       "pair": "BNBUSDT",
-      "fetched_at_iso": "2026-12-27 16:30:41",
+      "fetched_at_iso": "2026-12-27 16:33:41",
       "status": "error",
       "error": "HTTP Error 400: Bad Request"
     },
     {
       "coin": "SOL",
       "pair": "SOLUSDT",
-      "fetched_at_iso": "2026-12-27 16:30:43",
+      "fetched_at_iso": "2026-12-27 16:33:43",
       "status": "error",
       "error": "HTTP Error 400: Bad Request"
     },
     {
       "coin": "HYPE",
       "pair": "HYPEUSDT",
-      "fetched_at_iso": "2026-12-27 16:30:44",
+      "fetched_at_iso": "2026-12-27 16:33:44",
       "status": "error",
       "error": "HTTP Error 400: Bad Request"
     }
@@ -49,7 +49,7 @@
       "ref_close_date": "",
       "ref_close_price": "",
       "orderbook": [],
-      "fetched_at_iso": "2026-12-27 16:30:56"
+      "fetched_at_iso": "2026-12-27 16:33:52"
     },
     {
       "category": "طلا",
@@ -62,12 +62,12 @@
       "ref_close_date": "",
       "ref_close_price": "",
       "orderbook": [],
-      "fetched_at_iso": "2026-12-27 16:30:59"
+      "fetched_at_iso": "2026-12-27 16:33:55"
     },
     {
       "category": "طلا",
       "symbol": "گواهی سپرده پیوسته تمام سکه بهار آزادی طرح جدید",
-      "last_price": "٢,٤٥٦,٠٠٠",
+      "last_price": "٢,٤٥٣,٨٤٠",
       "change_pct": "٠.٧٠%",
       "open_price": "٢,٤٧٩,٩٩٠",
       "low_price": "",
@@ -75,12 +75,12 @@
       "ref_close_date": "",
       "ref_close_price": "",
       "orderbook": [],
-      "fetched_at_iso": "2026-12-27 16:30:59"
+      "fetched_at_iso": "2026-12-27 16:33:55"
     },
     {
       "category": "فلزات اساسی",
       "symbol": "گواهی سپرده پیوسته مس کاتد",
-      "last_price": "٢٨,٢٩٩,٩٤٠",
+      "last_price": "٢٨,٢٩٩,٩٢٠",
       "change_pct": "٢.٠٩%",
       "open_price": "٢٧,٨٦٠,٠٠٠",
       "low_price": "",
@@ -88,7 +88,7 @@
       "ref_close_date": "",
       "ref_close_price": "",
       "orderbook": [],
-      "fetched_at_iso": "2026-12-27 16:31:02"
+      "fetched_at_iso": "2026-12-27 16:33:59"
     },
     {
       "category": "فلزات اساسی",
@@ -101,7 +101,7 @@
       "ref_close_date": "",
       "ref_close_price": "",
       "orderbook": [],
-      "fetched_at_iso": "2026-12-27 16:31:02"
+      "fetched_at_iso": "2026-12-27 16:33:59"
     },
     {
       "category": "فلزات اساسی",
@@ -114,7 +114,7 @@
       "ref_close_date": "",
       "ref_close_price": "",
       "orderbook": [],
-      "fetched_at_iso": "2026-12-27 16:31:02"
+      "fetched_at_iso": "2026-12-27 16:33:59"
     },
     {
       "category": "فلزات اساسی",
@@ -127,7 +127,7 @@
       "ref_close_date": "",
       "ref_close_price": "",
       "orderbook": [],
-      "fetched_at_iso": "2026-12-27 16:31:02"
+      "fetched_at_iso": "2026-12-27 16:33:59"
     },
     {
       "category": "فلزات اساسی",
@@ -140,7 +140,7 @@
       "ref_close_date": "",
       "ref_close_price": "",
       "orderbook": [],
-      "fetched_at_iso": "2026-12-27 16:31:02"
+      "fetched_at_iso": "2026-12-27 16:33:59"
     },
     {
       "category": "فلزات اساسی",
@@ -153,7 +153,7 @@
       "ref_close_date": "",
       "ref_close_price": "",
       "orderbook": [],
-      "fetched_at_iso": "2026-12-27 16:31:02"
+      "fetched_at_iso": "2026-12-27 16:33:59"
     },
     {
       "category": "فلزات اساسی",
@@ -166,12 +166,12 @@
       "ref_close_date": "",
       "ref_close_price": "",
       "orderbook": [],
-      "fetched_at_iso": "2026-12-27 16:31:02"
+      "fetched_at_iso": "2026-12-27 16:33:59"
     },
     {
       "category": "سایر گواهی‌ها",
       "symbol": "گواهی سپرده پیوسته قیر",
-      "last_price": "٩٢٤,٥٦٠",
+      "last_price": "٩٢٤,٦٤٠",
       "change_pct": "-٠.١١%",
       "open_price": "٩١٢,٠٠٠",
       "low_price": "",
@@ -179,7 +179,7 @@
       "ref_close_date": "",
       "ref_close_price": "",
       "orderbook": [],
-      "fetched_at_iso": "2026-12-27 16:31:05"
+      "fetched_at_iso": "2026-12-27 16:34:02"
     },
     {
       "category": "سایر گواهی‌ها",
@@ -192,7 +192,7 @@
       "ref_close_date": "",
       "ref_close_price": "",
       "orderbook": [],
-      "fetched_at_iso": "2026-12-27 16:31:05"
+      "fetched_at_iso": "2026-12-27 16:34:02"
     },
     {
       "category": "سایر گواهی‌ها",
@@ -205,7 +205,7 @@
       "ref_close_date": "",
       "ref_close_price": "",
       "orderbook": [],
-      "fetched_at_iso": "2026-12-27 16:31:05"
+      "fetched_at_iso": "2026-12-27 16:34:02"
     },
     {
       "category": "سایر گواهی‌ها",
@@ -218,7 +218,7 @@
       "ref_close_date": "",
       "ref_close_price": "",
       "orderbook": [],
-      "fetched_at_iso": "2026-12-27 16:31:05"
+      "fetched_at_iso": "2026-12-27 16:34:02"
     }
   ]
 }
