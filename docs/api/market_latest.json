@@ -1,94 +1,94 @@
 {
-  "updated_at_iso": "2026-12-27 18:11:33",
+  "updated_at_iso": "2026-12-27 18:14:33",
   "binance_futures": [
     {
       "coin": "BTC",
       "pair": "BTCUSDT",
-      "last_price": "49973.80",
-      "mark_price": "49972.57096702",
-      "index_price": "50007.12521739",
-      "funding_rate": "-0.00000368",
-      "price_change_pct": "1.169",
+      "last_price": "49872.00",
+      "mark_price": "49876.05693478",
+      "index_price": "49901.35434783",
+      "funding_rate": "-0.00000491",
+      "price_change_pct": "0.976",
       "high_price_24h": "50218.70",
       "low_price_24h": "48924.00",
-      "volume_24h": "129175.627",
-      "best_bid": "49967.90",
-      "best_bid_qty": "8.886",
-      "best_ask": "49968.00",
-      "best_ask_qty": "6.605",
-      "fetched_at_iso": "2026-12-27 18:11:33",
+      "volume_24h": "130016.553",
+      "best_bid": "49872.20",
+      "best_bid_qty": "2.305",
+      "best_ask": "49872.30",
+      "best_ask_qty": "2.121",
+      "fetched_at_iso": "2026-12-27 18:14:33",
       "status": "ok"
     },
     {
       "coin": "ETH",
       "pair": "ETHUSDT",
-      "last_price": "1597.49",
-      "mark_price": "1597.47676423",
-      "index_price": "1598.64255814",
-      "funding_rate": "0.00005683",
-      "price_change_pct": "1.281",
+      "last_price": "1594.83",
+      "mark_price": "1594.90873697",
+      "index_price": "1595.47418605",
+      "funding_rate": "0.00005524",
+      "price_change_pct": "1.138",
       "high_price_24h": "1604.96",
       "low_price_24h": "1565.14",
-      "volume_24h": "2597203.379",
-      "best_bid": "1597.01",
-      "best_bid_qty": "322.333",
-      "best_ask": "1597.02",
-      "best_ask_qty": "130.819",
-      "fetched_at_iso": "2026-12-27 18:11:35",
+      "volume_24h": "2610204.750",
+      "best_bid": "1594.83",
+      "best_bid_qty": "139.433",
+      "best_ask": "1594.84",
+      "best_ask_qty": "33.455",
+      "fetched_at_iso": "2026-12-27 18:14:35",
       "status": "ok"
     },
     {
       "coin": "BNB",
       "pair": "BNBUSDT",
-      "last_price": "470.900",
-      "mark_price": "470.77024376",
-      "index_price": "470.52048260",
-      "funding_rate": "0.00004681",
-      "price_change_pct": "0.880",
+      "last_price": "470.000",
+      "mark_price": "470.00000000",
+      "index_price": "469.79582164",
+      "funding_rate": "0.00004595",
+      "price_change_pct": "0.701",
       "high_price_24h": "472.290",
       "low_price_24h": "464.060",
-      "volume_24h": "234543.02",
-      "best_bid": "470.780",
-      "best_bid_qty": "24.26",
-      "best_ask": "470.790",
-      "best_ask_qty": "23.85",
-      "fetched_at_iso": "2026-12-27 18:11:37",
+      "volume_24h": "235482.11",
+      "best_bid": "470.000",
+      "best_bid_qty": "19.42",
+      "best_ask": "470.010",
+      "best_ask_qty": "15.02",
+      "fetched_at_iso": "2026-12-27 18:14:37",
       "status": "ok"
     },
     {
       "coin": "SOL",
       "pair": "SOLUSDT",
-      "last_price": "60.6300",
-      "mark_price": "60.62192701",
-      "index_price": "60.64950030",
-      "funding_rate": "0.00001779",
-      "price_change_pct": "0.765",
+      "last_price": "60.5300",
+      "mark_price": "60.53037046",
+      "index_price": "60.55954041",
+      "funding_rate": "0.00001900",
+      "price_change_pct": "0.598",
       "high_price_24h": "60.7900",
       "low_price_24h": "59.3800",
-      "volume_24h": "9416222.39",
-      "best_bid": "60.6100",
-      "best_bid_qty": "1741.80",
-      "best_ask": "60.6200",
-      "best_ask_qty": "1903.84",
-      "fetched_at_iso": "2026-12-27 18:11:39",
+      "volume_24h": "9453830.43",
+      "best_bid": "60.5200",
+      "best_bid_qty": "1455.94",
+      "best_ask": "60.5300",
+      "best_ask_qty": "5895.81",
+      "fetched_at_iso": "2026-12-27 18:14:39",
       "status": "ok"
     },
     {
       "coin": "HYPE",
       "pair": "HYPEUSDT",
-      "last_price": "69.58400",
-      "mark_price": "69.59364167",
-      "index_price": "69.65408333",
-      "funding_rate": "0.00004652",
-      "price_change_pct": "-0.196",
+      "last_price": "69.55000",
+      "mark_price": "69.55500000",
+      "index_price": "69.59091667",
+      "funding_rate": "0.00004346",
+      "price_change_pct": "-0.322",
       "high_price_24h": "70.44700",
       "low_price_24h": "68.53200",
-      "volume_24h": "2513691.58",
-      "best_bid": "69.57400",
-      "best_bid_qty": "14.24",
-      "best_ask": "69.57500",
-      "best_ask_qty": "16.74",
-      "fetched_at_iso": "2026-12-27 18:11:41",
+      "volume_24h": "2516394.80",
+      "best_bid": "69.55500",
+      "best_bid_qty": "110.34",
+      "best_ask": "69.55600",
+      "best_ask_qty": "257.09",
+      "fetched_at_iso": "2026-12-27 18:14:41",
       "status": "ok"
     }
   ],
@@ -117,7 +117,7 @@
         "3,997,980",
         "46"
       ],
-      "fetched_at_iso": "2026-12-27 18:11:49"
+      "fetched_at_iso": "2026-12-27 18:14:49"
     },
     {
       "category": "طلا",
@@ -143,7 +143,7 @@
         "32,415,000",
         "866"
       ],
-      "fetched_at_iso": "2026-12-27 18:11:52"
+      "fetched_at_iso": "2026-12-27 18:14:52"
     },
     {
       "category": "طلا",
@@ -169,7 +169,7 @@
         "2,462,950",
         "141"
       ],
-      "fetched_at_iso": "2026-12-27 18:11:52"
+      "fetched_at_iso": "2026-12-27 18:14:52"
     },
     {
       "category": "فلزات اساسی",
@@ -195,7 +195,7 @@
         "28,469,290",
         "16"
       ],
-      "fetched_at_iso": "2026-12-27 18:11:56"
+      "fetched_at_iso": "2026-12-27 18:14:56"
     },
     {
       "category": "فلزات اساسی",
@@ -221,7 +221,7 @@
         "7,500,000",
         "73"
       ],
-      "fetched_at_iso": "2026-12-27 18:11:56"
+      "fetched_at_iso": "2026-12-27 18:14:56"
     },
     {
       "category": "فلزات اساسی",
@@ -247,7 +247,7 @@
         "1,017,470",
         "313"
       ],
-      "fetched_at_iso": "2026-12-27 18:11:56"
+      "fetched_at_iso": "2026-12-27 18:14:56"
     },
     {
       "category": "فلزات اساسی",
@@ -273,7 +273,7 @@
         "198,060",
         "165"
       ],
-      "fetched_at_iso": "2026-12-27 18:11:56"
+      "fetched_at_iso": "2026-12-27 18:14:56"
     },
     {
       "category": "فلزات اساسی",
@@ -299,7 +299,7 @@
         "4,336,400",
         "10"
       ],
-      "fetched_at_iso": "2026-12-27 18:11:56"
+      "fetched_at_iso": "2026-12-27 18:14:56"
     },
     {
       "category": "فلزات اساسی",
@@ -325,7 +325,7 @@
         "5,924,920",
         "37"
       ],
-      "fetched_at_iso": "2026-12-27 18:11:56"
+      "fetched_at_iso": "2026-12-27 18:14:56"
     },
     {
       "category": "فلزات اساسی",
@@ -351,7 +351,7 @@
         "116,000,000",
         "42"
       ],
-      "fetched_at_iso": "2026-12-27 18:11:56"
+      "fetched_at_iso": "2026-12-27 18:14:56"
     },
     {
       "category": "سایر گواهی‌ها",
@@ -377,7 +377,7 @@
         "923,800",
         "100"
       ],
-      "fetched_at_iso": "2026-12-27 18:11:59"
+      "fetched_at_iso": "2026-12-27 18:14:59"
     },
     {
       "category": "سایر گواهی‌ها",
@@ -403,7 +403,7 @@
         "10,240,200",
         "48"
       ],
-      "fetched_at_iso": "2026-12-27 18:11:59"
+      "fetched_at_iso": "2026-12-27 18:14:59"
     },
     {
       "category": "سایر گواهی‌ها",
@@ -429,7 +429,7 @@
         "29,780,000",
         "17"
       ],
-      "fetched_at_iso": "2026-12-27 18:11:59"
+      "fetched_at_iso": "2026-12-27 18:14:59"
     },
     {
       "category": "سایر گواهی‌ها",
@@ -455,7 +455,7 @@
         "5,789,950",
         "5"
       ],
-      "fetched_at_iso": "2026-12-27 18:11:59"
+      "fetched_at_iso": "2026-12-27 18:14:59"
     }
   ]
 }
